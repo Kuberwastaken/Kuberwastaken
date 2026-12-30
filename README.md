@@ -38,7 +38,7 @@ to my profile. WILD!!!
 # Find Me On:
 
 <a href="https://www.linkedin.com/in/kubermehta/" style="color: #00ff00;">LinkedIn</a> | 
-<a href="https://www.kaggle.com/kubermehta" style="color: #00ff00;">Kaggle</a> | 
+<a href="https://www.alphaxiv.org/@kuber-mehta" style="color: #00ff00;">AlphaXiv</a> | 
 <a href="https://huggingface.co/Kuberwastaken" style="color: #00ff00;">Hugging Face</a> | 
 <a href="https://twitter.com/kuberwastaken" style="color: #00ff00;">Twitter</a>
 
