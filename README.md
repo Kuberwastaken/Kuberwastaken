@@ -8,7 +8,7 @@ Hey! I'm Kuber - an AI developer & Tech Enthusiast from New Delhi, currently a C
 I'm very ADHD-pilled in my projects and bring a lot of fun & interesting ideas to life (I call them SideQuests)
 I've [built and shipped 53+ projects](https://kuber.studio/#/projects) in the past year.
 
-I love nerding out about AI, SLMs (Small Language Models), [Maths](http://kuber.studio/math), Social Media Algorithms, Retro gaming and Insane Compression Problems like [The Backdooms](https://github.com/kuberwastaken/backdooms), [MiniCraft](https://github.com/Kuberwastaken/minicraft) and [PicoGPT](https://github.com/Kuberwastaken/picogpt).
+I love nerding out about AI, SLMs (Small Language Models), [Agentic Math](http://kuber.studio/math), Social Media Algorithms, Retro gaming and Insane Compression Problems like [The Backdooms](https://github.com/kuberwastaken/backdooms), [MiniCraft](https://github.com/Kuberwastaken/minicraft) and [PicoGPT](https://github.com/Kuberwastaken/picogpt).
 
 ### Currently working on:
 
